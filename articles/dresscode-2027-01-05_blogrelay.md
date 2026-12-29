@@ -13,6 +13,8 @@ publication_name: "dress_code"
 
 ヘルプサイトの更新が追いつかねぇ。
 
+![5つの開発チームから成果物が次々と流れてきて、マニュアル担当者が大慌てで更新しているドット絵のアニメーション](/images/articles/dresscode-2027-01-05_blogrelay/help-site-factory.gif)
+
 そんな年末を過ごしていたので、最近の悩みや仕事を通じて感じたことを書いてみます。この記事は、[Dress Code 2027年1月 ブログリレー](https://blog-relay.dress-code.com/2027-01)の1月5日の記事です。
 
 :::message
