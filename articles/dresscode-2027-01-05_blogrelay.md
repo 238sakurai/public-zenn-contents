@@ -1,6 +1,6 @@
 ---
 title: "ヘルプサイトの更新が追いつかねぇ。"
-emoji: "🏃"
+emoji: "♾️"
 type: "idea" # tech: 技術記事 / idea: アイデア
 topics: ["カスタマーサクセス", "テクニカルサポート", "マニュアル", "ドキュメント", "ai"]
 published: false
